@@ -1,0 +1,13 @@
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Debug\Laboratornaya6_Compil.csproj.AssemblyReference.cache
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Debug\Laboratornaya6_Compil.Properties.Resources.resources
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Debug\Laboratornaya6_Compil.csproj.GenerateResource.cache
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Debug\Laboratornaya6_Compil.csproj.CoreCompileInputs.cache
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\bin\Debug\Laboratornaya6_Compil.exe.config
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\bin\Debug\Laboratornaya6_Compil.exe
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\bin\Debug\Laboratornaya6_Compil.pdb
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Debug\Laboratornaya6_Compil.Compil.resources
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Debug\Laboratornaya6_Compil.exe
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Debug\Laboratornaya6_Compil.pdb
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Verify\Laboratornaya6_Compil.exe.config
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Verify\Laboratornaya6_Compil.exe
+C:\Users\yukom\source\repos\Laboratornaya6_Compil\Laboratornaya6_Compil\obj\Verify\Laboratornaya6_Compil.pdb
